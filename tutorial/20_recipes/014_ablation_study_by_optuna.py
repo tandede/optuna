@@ -260,7 +260,7 @@ print(f"Total trials: {len(study_conditional.trials)}")
 #        for trial in study.trials:
 #            if trial.state == optuna.trial.TrialState.RUNNING:
 #                if (datetime.now() - trial.datetime_start).total_seconds() > grace_period:
-#                    study.tell(trial, state=optuna.trial.TrialState.FAIL)
+#                    study.tell(trial.number, state=optuna.trial.TrialState.FAIL)
 #                    study.enqueue_trial(trial.params)
 
 ###################################################################################################
